@@ -14,7 +14,7 @@ Alongside research, I build, launch, and operate web services including ChatCore
 
 ## 🌏 Vision
 
-I aim to implement AI agents in society to foster a world where human communication flourishes. I want AI to be woven naturally into everyday life — present in the robots and displays we pass simply by walking through the city. By delegating daily tasks to AI, I want to create a society where people can truly focus on meaningful, face-to-face interactions.
+I aim to implement AI agents in society to foster a world where human communication flourishes. I want AI to be woven naturally into everyday life — present in the robots and displays we pass simply by walking through the city. By delegating everyday tasks to AI, I want to give people more time to talk, spend time together, and be fully present in face-to-face conversations.
 
 ## 🔬 Current Research
 
@@ -113,7 +113,7 @@ _Last updated: 2026-10-12_
 
 ## 🌏 ビジョン
 
-AIエージェントの社会実装を通じて、人同士のコミュニケーションがより促進される豊かな社会の実現を目指しています。街を歩けばロボットやディスプレイなど、AIが当たり前のように生活に溶け込んでいる——そんな社会を作りたいと考えています。「日常のタスクをAIに委ね、人が対面でのコミュニケーションに集中できる社会」を実現することが私の目標です。
+AIエージェントの社会実装を通じて、人同士のコミュニケーションがより促進される豊かな社会の実現を目指しています。街を歩けばロボットやディスプレイなど、AIが当たり前のように生活に溶け込んでいる——そんな社会を作りたいと考えています。日常のタスクをAIに委ねることで、人が誰かと話したり、一緒に過ごしたりする時間を生み出し、対面でのコミュニケーションに集中できる社会を実現したいと考えています。
 
 ## 🔬 現在の研究
 
